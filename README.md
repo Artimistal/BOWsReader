@@ -42,7 +42,7 @@ Made-up text and a pretend Google (`tests/harness.py`). They need `pip install p
 2. Raise the number in `sw.js`, and add any new file to its list.
 3. If a shared file changed, copy it to the other reader and release that one too.
 4. Check that no book text or names are in the change, then push to `main`. It is live in a few minutes.
-5. Update the documents and the code copy in Drive, then the safety copy.
+5. Update the documents and the code copy in Drive.
 
 ## Copyright
 

@@ -49,4 +49,4 @@ Before the first release on any web address, and whenever sign-in, public pages 
 
 ## Copyright
 
-Copyright 2026 Nadia Zerrouki. All rights reserved. No licence is granted. See `LICENSE`.
+© 2026 Artimistal. All rights reserved. No licence is granted. See `LICENSE`.
